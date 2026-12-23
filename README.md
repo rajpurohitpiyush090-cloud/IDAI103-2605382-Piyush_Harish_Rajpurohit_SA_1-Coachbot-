@@ -1,3 +1,5 @@
+<img width="494" height="493" alt="Screenshot 2026-12-23 at 8 38 23 AM" src="https://github.com/user-attachments/assets/2cfe24ca-f0c3-4ad5-a3c9-8c317526cfcc" />
+<img width="494" height="493" alt="Screenshot 2026-12-23 at 8 38 23 AM" src="https://github.com/user-attachments/assets/d61f2a9a-1245-4805-bcd4-cfbcb1cc5678" />
 # CoachBot AI
 
 A virtual coach for young athletes, built with Streamlit and the Gemini API.
